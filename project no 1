@@ -1,0 +1,9 @@
+1. Open Android Studio.
+2. Choose New Project.
+3. Select Empty Activity, then click Next.
+4. Set:
+   - Name: MyAppLauncher
+   - Language: Kotlin
+   - Leave the other settings at their defaults for now.
+5. Click Finish and wait for Android Studio to set up the project.
+Step 2: Tell Android which apps your app can see
